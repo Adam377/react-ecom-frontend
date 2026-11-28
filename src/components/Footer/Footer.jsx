@@ -17,11 +17,11 @@ const Footer = () => {
                     </section>
                     <section className={styles.footerColumn}>
                         <h3>CUSTOMER SERVICE</h3>
-                        <p>Contact Us</p>
+                        <NavLink to="/contact">Contact Us</NavLink>
                     </section>
                     <section className={styles.footerColumn}>
                         <h3>PRODUCTS</h3>
-                        <p>View products</p>
+                        <NavLink to="/products">View products</NavLink>
                     </section>
                 </div>
             </div>

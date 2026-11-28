@@ -8,10 +8,10 @@ Stuff to add:
 - Modal when item is added to cart;
 - Footer pages;
 - Wishlist;
-- Contact form;
 - Add product categories;
 - Stop user from adding product to cart twice;
 - Make home page products clickable;
 - Make product title clickable on product page;
 - Fix site not rendering if trying to access product not existing via URL;
+- Fix mobile styling for header and navigation;
 - 

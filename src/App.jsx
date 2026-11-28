@@ -15,6 +15,7 @@ import productsJson from './data/products.json';
 import './App.css';
 import CartDetail from './pages/CartDetail/CartDetail.jsx';
 import FAQs from './pages/FAQs/FAQs.jsx';
+import Contact from './pages/Contact/Contact.jsx';
 
 const storeLocalData = async() => {
   setItem("products", productsJson)
@@ -32,6 +33,7 @@ function App() {
           <Routes>
             <Route index element={<Home />} />
             <Route path="cart-detail" element={<CartDetail />} />
+            <Route path="/contact" element={<Contact />}/>
             <Route path="/downloads" element={<Downloads />} />
             <Route path="/products" element={<Products />} />
             <Route path="/products/:id" element={<ProductDetail />} />
