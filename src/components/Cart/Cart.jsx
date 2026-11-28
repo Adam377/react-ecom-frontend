@@ -18,7 +18,7 @@ const Cart = () => {
                 <div className={styles.cartContainer}>
                     <FontAwesomeIcon icon={faShoppingCart} />
                 </div>
-                {cartQuantity}
+                {/* {cartQuantity} */}
             </NavLink>
         </>
     )

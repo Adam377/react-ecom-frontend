@@ -5,14 +5,14 @@
     padding: 60px 70px 40px;
 }
 
+.footerContainer a {
+    color: white;
+    text-decoration: none;
+}
+
 .footerContent {
     text-align: center;
     display: grid;
-}
-
-.footerLink {
-    color: white;
-    text-decoration: none;
 }
 
 @media (min-width: 600px) {

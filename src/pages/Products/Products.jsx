@@ -1,6 +1,6 @@
-import { useParams } from 'react-router-dom';
-import WideCard from '../../components/Cards/WideCard';
 import { useProductContext } from '../../context/ProductContext';
+
+import WideCard from '../../components/Cards/WideCard';
 
 import styles from './Products.module.css';
 

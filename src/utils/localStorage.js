@@ -1,17 +1,17 @@
-export const setItem = (key, value) => {
+export const getItem = (key) => {
     try {
-        window.localStorage.setItem(key, JSON.stringify(value));
+        const item = window.localStorage.getItem(key);
+
+        return item;
     }
     catch(error) {
         console.log(error);
     }
 }
 
-export const getItem = (key) => {
+export const setItem = (key, value) => {
     try {
-        const item = window.localStorage.getItem(key);
-
-        return item;
+        window.localStorage.setItem(key, JSON.stringify(value));
     }
     catch(error) {
         console.log(error);

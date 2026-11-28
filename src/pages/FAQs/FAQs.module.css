@@ -1,0 +1,28 @@
+.faqAnswer {
+    padding-top: 10px;
+}
+
+.faqContainer {
+    padding: 20px 0px 10px 0px;
+}
+
+.faqName {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .title, .faqName {
+        text-align: center;
+    }
+}
